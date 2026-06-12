@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter), sans-serif;
+  --font-urdu: var(--font-noto-naskh), var(--font-noto-nastaliq), serif;
+  
+  --color-brand-50: #ecfdf5;
+  --color-brand-100: #d1fae5;
+  --color-brand-500: #10b981;
+  --color-brand-600: #059669;
+  --color-brand-700: #047857;
+  --color-brand-950: #022c22;
+}
+
+body {
+  font-family: var(--font-inter), sans-serif;
+}
+
+/* Custom font styles for Urdu readable text */
+.font-urdu {
+  font-family: var(--font-noto-naskh), var(--font-noto-nastaliq), serif;
+  direction: rtl;
+  text-align: right;
+  line-height: 2.1;
+  letter-spacing: 0px;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #020617; /* slate-950 */
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b; /* slate-800 */
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #10b981; /* emerald-500 */
+}
